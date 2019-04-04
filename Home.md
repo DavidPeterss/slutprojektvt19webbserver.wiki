@@ -1,5 +1,8 @@
 Welcome to the slutprojektvt19webbserver wiki!
 
-**2019-03-28
+##2019-03-28
 Fixade login systemet helt och hållet och fixade så man kan göra posts samt se dem utan att vara inloggad och som inloggad. 
-Allting fungerar än så länge. Nästa steg är att kunna posta bilder och videor med en beskrivande text samt ha möjligheten att kommentera och gilla dessa som användare. 
+Allting fungerar än så länge. Nästa steg är att kunna posta bilder och videor med en beskrivande text samt ha möjligheten att kommentera och gilla dessa som användare.
+
+##2019-04-04
+Inga skillnader i koden eller nya funktioner på webbsidan utan började skriva på projektplanen som inte var skriven tidigare. Lagt upp hur min vision för webbsidan ser ut samt vilka funktioner som planeras att vara tillgängliga på webbsidan. Började gå igenom de filer och mappar jag använder samt vilka funktioner de har. Nästa gång skall projektplanen skrivas färdigt för tillfället, d.v.s. Gå igenom resterande filer och mappar jag använder samt gör ett ER-diagram. Blir det klart i tid skall jag även försöka skapa en utloggningsknapp samt (om det finns tid över) fortsätta med kodningen för att implementera bilder som användare i sina posts. 
