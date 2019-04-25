@@ -9,3 +9,6 @@ Inga skillnader i koden eller nya funktioner på webbsidan utan började skriva 
 
 ##2019-04-11
 Användare kan nu lägga upp bilder som är synliga för alla användare tillsammans med sina inlägg. Tog lite hjälp men lyckas lagra bilderna i public under img mappen, än så länge tror jag endast jpg filer går att lägga ut. Fixat så att bildnamnen är randomisade vilket gör att användare kan lägga ut bilder där de har döpt bilden till samma namn. Går även att logga ut.  Började arbeta på ett like respektive dislike system och skall fortsätta med det nästa gång, om tid finns över skall jag även försöka fixa så att det går att se vilken användare som har publicerat inläggen. Fortfarande inte klar med ER-diagrammet men fixar det innan nästa lektion förhoppningsvis.
+
+##2019-04-25
+Efter jobbande under hela lovet samt hela lektionen, fungerar äntligen like och dislike knapparna som de ska. Använt google för att använda update funktionen på rätt sätt och har även fixat så det står vilken användare som är inloggad. Nästa gång siktar jag på att kunna redigera och ändra användarnamn respektive lösenord och göra färdigt ER-diagrammet.
