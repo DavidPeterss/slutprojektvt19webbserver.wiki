@@ -12,3 +12,6 @@ Användare kan nu lägga upp bilder som är synliga för alla användare tillsam
 
 ##2019-04-25
 Efter jobbande under hela lovet samt hela lektionen, fungerar äntligen like och dislike knapparna som de ska. Använt google för att använda update funktionen på rätt sätt och har även fixat så det står vilken användare som är inloggad. Nästa gång siktar jag på att kunna redigera och ändra användarnamn respektive lösenord och göra färdigt ER-diagrammet.
+
+##2019-05-02
+Arbetade med authorization i allmänhet och lyckades lösa en delete knapp som endast dyker upp för de posts man själv har lagt upp. Lyckades dessutom göra så att appen inte kraschar om användaren INTE är inloggad med en before loop och en error 404 loop, men om man är inloggad går det fortfarande att krascha hemsidan. Sökt på google för att komma fram till hur man använder delete statements. Tills imorgon behöver jag fixa så att sidan inte går att krascha vare sig man är inloggad eller inte. 
