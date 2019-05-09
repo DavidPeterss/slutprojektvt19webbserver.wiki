@@ -18,3 +18,6 @@ Arbetade med authorization i allmänhet och lyckades lösa en delete knapp som e
 
 2019-05-03 
 Allting fungerade precis som det skulle, säkerheten var bra (gick fortfarande att ddosa) och jag hade egentligen bara dokumentation och omstrukturering av kod att göra. Sen skulle jag flytta en kolumn (Likes) från ett table till ett annat av någon anledning, vilket ledde till att jag blev tvungen att skriva om mer eller mindre hela funktionen till likes. Nu fungerar absolut ingenting som det ska förutom inloggningen, jag vet inte vad problemet är, har suttit med samma problem i snart 8 timmar på inlämningsdagen, tänker inte lämna in skiten för webbsidan suger kuk och jag ger upp på det här ämnet. Kan tillägga att jag inte kommer kunna dokumentera den här skiten heller för att jag inte vet vad mina funktioner gör längre och min livsvilja sjunker för varje minut av dagen då jag redan lagt så obeskrivligt mycket tid på likesystemet, som tillslut fungerade och jag kommer evigt vara frågande till varför jag skulle ändra på det och förstöra de timmar jag lagt på projektet.
+
+2019-05-03 
+Började med dokumentationen av koden, kom en bit in på app.rb och siktar på att göra färdigt det innan nästa lektion. Började fixa med att ändra i routsen på mina funktioner så att det skall vara möjligt att byta ut sinatra utan att det skapar mycket större problem.
