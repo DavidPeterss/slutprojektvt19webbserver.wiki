@@ -21,3 +21,6 @@ Allting fungerade precis som det skulle, säkerheten var bra (gick fortfarande a
 
 2019-05-03 
 Började med dokumentationen av koden, kom en bit in på app.rb och siktar på att göra färdigt det innan nästa lektion. Började fixa med att ändra i routsen på mina funktioner så att det skall vara möjligt att byta ut sinatra utan att det skapar mycket större problem.
+
+2019-05-03
+Gjorde färdigt arkitektur i projektplanen, skall göra ER-diagram, validering för ALLA routes bl.a. begränsa tecken för posts och validera img inlägg o.s.v. 
